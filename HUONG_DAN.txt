@@ -1,0 +1,9 @@
+DỊCH MÁY PHẦN CÒN LẠI (19 gói: 06 và 12 đến 29, khoảng 7.600 dòng)
+1) Cài Python 3 (nếu chưa có), mở Command Prompt tại thư mục này, chạy:
+      pip install deep-translator
+2) Chạy:
+      python dich_may.py in out
+   Mất khoảng 30-60 phút (có thể tắt và chạy lại, nó tự làm tiếp nhờ cache.json).
+3) Gửi toàn bộ thư mục "out" (hoặc nén thành zip) lại cho Claude. Claude sẽ ghép vào american.gxt,
+   kiểm tra lỗi mã ~..~, và chỉnh giọng theo bạn ở những chỗ quan trọng (email, tin nhắn, radio).
+Lưu ý: dịch máy cho ra bản tạm, văn phong chưa đúng chất game; chửi thề sẽ bị nhẹ hoặc sai, Claude sẽ chỉnh sau.
